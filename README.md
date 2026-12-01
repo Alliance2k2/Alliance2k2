@@ -1,88 +1,260 @@
-# Hi, I’m Alliance Irigenera
 
-### Data Science | Statistical Modeling | Data Applications
+<h1 align="center">Hi 👋, I'm Alliance Irigenera</h1>
 
-I am a Citizen Science Research Fellow at the African Institute for Mathematical Sciences (AIMS), Rwanda. I hold a Master of Science in Mathematical Sciences, specializing in Data Science, and a Bachelor of Science in Mathematics, Option Statistics, from the University of Rwanda.
+<h3 align="center">
+Data Scientist | Research Fellow | AI & Software Development
+</h3>
 
-My work connects statistical research, machine learning, and application development. I use data to investigate problems in public health, economics, agriculture, and logistics, and build dashboards and reporting tools that make findings accessible.
+<p align="center">
+Transforming data into knowledge, intelligent applications, and real-world impact.
+</p>
 
-## What I Work On
+<p align="center">
+<a href="https://www.linkedin.com/in/alliance-irigenera">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:alliance.irigenera@aims.ac.rw">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
 
-- Preparing, validating, and analyzing datasets using Python, R, and SQL.
-- Developing and evaluating predictive and statistical models.
-- Building interactive dashboards for exploring data and communicating results.
-- Developing REST APIs and relational data workflows for reporting applications.
-- Investigating temporal patterns and regional variation in health data.
+---
 
-## Selected Projects
+## 👩‍💻 About Me
 
-### Agricultural and Community Monitoring Platform — CS-IRCFS
+I am a Data Science Professional and Citizen Science Research Fellow at the African Institute for Mathematical Sciences (AIMS Rwanda).
 
-A working prototype for agricultural and community monitoring in Bugesera, Rwanda.
+My work bridges mathematics, statistical research, artificial intelligence, and software development to address real-world challenges.
 
-- Built a FastAPI backend with SQLAlchemy data models and PostgreSQL integration.
-- Developed planner and management dashboards for crop, irrigation, rainfall, and community reports.
-- Implemented incident assignment, status tracking, action histories, and a prioritized planner queue.
-- Added searchable tables, management forms, and CSV exports.
+- 🎓 MSc in Mathematical Sciences (Data Science) — AIMS Rwanda.
+- 🎓 BSc in Mathematics (Statistics) — University of Rwanda.
+- 🔬 Researching citizen science and applied statistical methods.
+- 🤖 Exploring Artificial Intelligence, LLMs, and RAG systems.
+- 💻 Building data-driven applications, APIs, and interactive dashboards.
+- 🌍 Passionate about technology for sustainable development.
+- 📍 Based in Kigali, Rwanda.
 
-**Status:** Prototype with simulated phone reporting and SMS-response workflows.
+---
 
-**Technologies:** Python, FastAPI, SQLAlchemy, PostgreSQL, JavaScript, HTML, CSS.
+## 🚀 Areas of Expertise
 
-[View repository](https://github.com/Alliance2k2/cs-ircfs-platform)
+- Data Science and Advanced Analytics
+- Machine Learning and Predictive Modeling
+- Statistical and Functional Data Analysis
+- Artificial Intelligence and LLM Applications
+- Data Visualization and Business Intelligence
+- Backend and Web Application Development
+- Database Management and Data Engineering
+- Citizen Science and Applied Research
 
-### Financial Stability and Economic Crises in Africa
+---
 
-- Analyzed 1,059 country-year observations across 13 African countries.
-- Compared logistic regression, random forest, and gradient boosting models for systemic crisis prediction.
-- Achieved up to 0.89 ROC-AUC and selected random forest for its precision–recall balance.
-- Deployed a Streamlit dashboard for exploring economic indicators and crisis-risk predictions.
+## 🛠️ Languages and Technologies
 
-**Technologies:** Python, Pandas, scikit-learn, Streamlit.
+### Programming Languages
 
-### Functional Data Analysis in Analysing Malaria Data at Regional and National levels
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-My master’s research at AIMS Rwanda, supervised by Prof. Fabrizio Ruggeri.
+### Data Science and Machine Learning
 
-- Applied Functional Data Analysis to represent malaria incidence as continuous functions over time.
-- Investigated temporal dynamics, seasonal patterns, and geographical variation.
-- Compared functional approaches with traditional statistical methods for time series analysis.
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
-### Last Mile Logistics Delivery Performance Dashboard
+### Backend and Web Development
 
-- Integrated relational datasets using Python and SQL.
-- Applied data cleaning, validation, and feature engineering.
-- Built an interactive Streamlit dashboard to explore delivery performance and customer satisfaction.
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)
 
-## Technical Skills
+### Databases
 
-| Area | Skills and tools |
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Visualization and Business Intelligence
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+### Development and Research Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+
+---
+
+## 📂 Featured Projects
+
+### 🌱 CS-IRCFS — Citizen Science Platform
+
+An agricultural and community monitoring platform designed to support data collection, incident reporting, community feedback, and evidence-based decision-making in Bugesera, Rwanda.
+
+**Key features:**
+
+- Agricultural and irrigation monitoring.
+- Community incident reporting and feedback.
+- Interactive management and planning dashboards.
+- Incident assignment and resolution tracking.
+- Relational database management.
+- Data analytics and reporting.
+- Simulated SMS and mobile reporting workflows.
+
+**Status:** Working prototype under active development.
+
+**Tech Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, JavaScript, HTML, CSS.
+
+🔗 [Explore Repository](https://github.com/Alliance2k2/cs-ircfs-platform)
+
+---
+
+### 🤖 AI-Powered Applications and RAG Systems
+
+Exploring the development of intelligent applications that combine large language models with external knowledge retrieval.
+
+**Current focus:**
+
+- Retrieval-Augmented Generation (RAG).
+- Document processing and information retrieval.
+- AI-powered conversational interfaces.
+- Context-aware question answering.
+- Responsible AI development.
+
+**Status:** Learning and prototype development.
+
+---
+
+### 📈 Financial Stability and Economic Crises in Africa
+
+A machine learning project investigating systemic financial crises across African countries.
+
+- Analyzed 1,059 country-year observations.
+- Covered 13 African countries.
+- Compared logistic regression, random forest, and gradient boosting.
+- Achieved up to 0.89 ROC-AUC.
+- Developed an interactive Streamlit dashboard.
+
+**Tech Stack:** Python, Pandas, Scikit-learn, Streamlit.
+
+---
+
+### 🦟 Functional Data Analysis of Malaria
+
+Master's research conducted at AIMS Rwanda under the supervision of Prof. Fabrizio Ruggeri.
+
+The research investigates malaria incidence patterns at regional and national levels using Functional Data Analysis.
+
+**Research methods:**
+
+- B-spline smoothing.
+- Functional data representation.
+- Functional Principal Component Analysis.
+- Functional clustering.
+- Functional regression.
+- Temporal and geographical analysis.
+
+**Tech Stack:** R, Functional Data Analysis, Statistical Modeling, LaTeX.
+
+---
+
+### 🚚 Last Mile Logistics Analytics
+
+A data analytics project investigating delivery performance, operational efficiency, and customer satisfaction.
+
+- Relational data integration.
+- Data cleaning and validation.
+- Feature engineering.
+- Delivery performance analysis.
+- Interactive dashboard development.
+
+**Tech Stack:** Python, SQL, Pandas, Streamlit.
+
+---
+
+## 💼 Professional Experience
+
+### Citizen Science Research Fellow
+**African Institute for Mathematical Sciences — Rwanda**
+
+- Conducting community-based agricultural research.
+- Developing digital citizen science solutions.
+- Supporting community engagement and data collection.
+- Translating research findings into actionable insights.
+
+### Data Science Intern
+**National Bank of Rwanda**
+
+- Economic and financial data analysis.
+- Statistical modeling and economic indicators.
+- Data visualization and reporting.
+- Analysis of inflation, GDP, and balance of payments.
+
+### Coach and Mentor
+**Rwanda Mathematical Olympiad**
+
+- Supporting mathematical problem-solving.
+- Mentoring secondary school students.
+- Preparing students for mathematical competitions.
+
+---
+
+## 🎓 Education
+
+| Degree | Institution |
 |---|---|
-| Programming | Python, R, SQL |
-| Data preparation | Pandas, NumPy, data cleaning, validation, feature engineering |
-| Statistics and machine learning | Regression, classification, clustering, time series analysis, hypothesis testing, model evaluation |
-| Visualization | Streamlit, Power BI, Matplotlib, Seaborn, ggplot2, Excel |
-| Application development | FastAPI, SQLAlchemy, PostgreSQL, SQLite, HTML, CSS, JavaScript |
-| Development tools | Git, GitHub, Apache Spark |
+| MSc Mathematical Sciences — Data Science | AIMS Rwanda |
+| BSc Mathematics — Statistics | University of Rwanda |
 
-## Experience
+---
 
-**Citizen Science Research Fellow — AIMS Rwanda**  
-Design and coordinate community-based agricultural research, including planning community engagement and sharing findings with participants and institutional stakeholders.
+## 🌱 Currently Learning
 
-**Data Science Intern — National Bank of Rwanda**  
-Analyzed economic-sector data using Python and built statistical models for indicators including inflation and balance of payments.
+- Large Language Models (LLMs).
+- Retrieval-Augmented Generation (RAG).
+- Full-Stack Software Development.
+- MLOps and Production Deployment.
+- Data Engineering.
+- Responsible Artificial Intelligence.
+- Natural Language Processing for African Languages.
 
-**Coach and Mentor — Rwanda Mathematical Olympiad**  
-Support secondary school students in mathematical problem-solving and preparation for competitions.
+---
 
-## Learning Interests
+## 🤝 Open to Collaboration
 
-I am interested in strengthening my skills in production deployment, MLOps, and responsible AI, and exploring language technologies for African languages.
+I am interested in collaborating on:
 
-## Connect
+- Data Science and Machine Learning projects.
+- Artificial Intelligence applications.
+- Statistical and interdisciplinary research.
+- Citizen Science and sustainable development.
+- Data engineering and software development.
+- Open-source initiatives.
 
-- **Location:** Kigali, Rwanda
-- **Email:** [alliance.irigenera@aims.ac.rw](mailto:alliance.irigenera@aims.ac.rw)
-- **LinkedIn:** [Alliance Irigenera](https://www.linkedin.com/in/alliance-irigenera)
-- **GitHub:** [Alliance2k2](https://github.com/Alliance2k2)
+---
+
+## 📫 Let's Connect
+
+- 📍 Kigali, Rwanda
+- 📧 alliance.irigenera@aims.ac.rw
+- 💼 [LinkedIn](https://www.linkedin.com/in/alliance-irigenera)
+- 💻 [GitHub](https://github.com/Alliance2k2)
+
+---
+
+<p align="center">
+<i>Driven by curiosity, grounded in mathematics, and committed to building solutions that matter.</i>
+</p>
+
+<h3 align="center">
+Thanks for visiting my profile! ⭐
+</h3>
+
